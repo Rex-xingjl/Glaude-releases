@@ -7,11 +7,11 @@
 **All-round protection for your Claude environment**
 
 Network, proxy, browser and system. Set up once, protected continuously.<br>
-Secure browsing built in, with no embedded browser to install. Native and lightweight: about a 10 MB download.
+Native and lightweight, with secure browsing built in. No extra browser to install.
 
 [简体中文](README.md) | **English**
 
-[![Download](https://img.shields.io/badge/Download-latest-2ea44f?style=flat&logo=apple&logoColor=white)](https://github.com/Rex-xingjl/Glaude-releases/releases/latest) [![Release](https://img.shields.io/github/v/release/Rex-xingjl/Glaude-releases?style=flat&label=version&color=D97757)](https://github.com/Rex-xingjl/Glaude-releases/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Rex-xingjl/Glaude-releases/total?style=flat&label=downloads&color=blue)](https://github.com/Rex-xingjl/Glaude-releases/releases) ![macOS](https://img.shields.io/badge/macOS-14%2B-000000?style=flat&logo=apple&logoColor=white) ![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-arm64-555555?style=flat) ![Size](https://img.shields.io/badge/download-~10%20MB-8A2BE2?style=flat)
+[![Download](https://img.shields.io/badge/Download-latest-2ea44f?style=flat&logo=apple&logoColor=white)](https://github.com/Rex-xingjl/Glaude-releases/releases/latest) [![Release](https://img.shields.io/github/v/release/Rex-xingjl/Glaude-releases?style=flat&label=version&color=D97757)](https://github.com/Rex-xingjl/Glaude-releases/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Rex-xingjl/Glaude-releases/total?style=flat&label=downloads&color=blue)](https://github.com/Rex-xingjl/Glaude-releases/releases) ![macOS](https://img.shields.io/badge/macOS-14%2B-000000?style=flat&logo=apple&logoColor=white) ![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-arm64-555555?style=flat)
 
 </div>
 
@@ -34,7 +34,7 @@ Glaude does not embed a browser engine. It launches the Microsoft Edge, Brave, V
 
 ### Native and lightweight
 
-Glaude is written natively in Swift and bundles no browser or runtime, so the download is only about 10 MB. It lives quietly in the menu bar.
+Glaude is a native Swift app that bundles no browser engine or additional runtime. It lives quietly in the menu bar.
 
 ## Install
 

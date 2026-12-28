@@ -7,11 +7,11 @@
 **全方位守护你的 Claude 使用环境**
 
 网络、代理、浏览器、系统，一处配置，持续守护。<br>
-内置安全浏览器能力，无需另装内嵌浏览器；原生轻量，安装包仅约 10 MB。
+原生轻量，内置安全浏览器能力，无需额外安装浏览器。
 
 **简体中文** | [English](README.en.md)
 
-[![Download](https://img.shields.io/badge/下载-最新版本-2ea44f?style=flat&logo=apple&logoColor=white)](https://github.com/Rex-xingjl/Glaude-releases/releases/latest) [![Release](https://img.shields.io/github/v/release/Rex-xingjl/Glaude-releases?style=flat&label=版本&color=D97757)](https://github.com/Rex-xingjl/Glaude-releases/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Rex-xingjl/Glaude-releases/total?style=flat&label=下载量&color=blue)](https://github.com/Rex-xingjl/Glaude-releases/releases) ![macOS](https://img.shields.io/badge/macOS-14%2B-000000?style=flat&logo=apple&logoColor=white) ![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-arm64-555555?style=flat) ![Size](https://img.shields.io/badge/安装包-约%2010%20MB-8A2BE2?style=flat)
+[![Download](https://img.shields.io/badge/下载-最新版本-2ea44f?style=flat&logo=apple&logoColor=white)](https://github.com/Rex-xingjl/Glaude-releases/releases/latest) [![Release](https://img.shields.io/github/v/release/Rex-xingjl/Glaude-releases?style=flat&label=版本&color=D97757)](https://github.com/Rex-xingjl/Glaude-releases/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Rex-xingjl/Glaude-releases/total?style=flat&label=下载量&color=blue)](https://github.com/Rex-xingjl/Glaude-releases/releases) ![macOS](https://img.shields.io/badge/macOS-14%2B-000000?style=flat&logo=apple&logoColor=white) ![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-arm64-555555?style=flat)
 
 </div>
 
@@ -34,7 +34,7 @@ Glaude 不内嵌浏览器内核，而是直接调用你已安装的 Microsoft Ed
 
 ### 原生轻量
 
-Glaude 使用 Swift 原生开发，不捆绑浏览器或运行时，安装包仅约 10 MB。它常驻菜单栏，不打扰日常使用。
+Glaude 使用 Swift 原生开发，不捆绑浏览器内核或额外运行时。它常驻菜单栏，不打扰日常使用。
 
 ## 安装
 
